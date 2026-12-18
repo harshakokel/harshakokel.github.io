@@ -248,7 +248,7 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://harshakokel.com/news/</guid>
-      <description>All Updates Five paper updates. 1. Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles at NeurIPS 2026, led by Wang Ma, 2. Selective Escalation from Deterministic to Generative Compliance Validation at IEEE Big Data, led by Kushal Bhandari and Ranjan Sinha, 3. Virtual Data Machine: Agentic Build of an Autonomous Data Stack at the AAAI 2027 Demo Track, 4. PlanForge: Synthesizing Planners from Natural Language with an LLM-Driven Architect-Builder-Runner Pipeline at a COLM workshop, led by Sarvesh Baskar and Raviteja Bommireddy, and 5.</description>
+      <description>All Updates Five paper updates. 1. PlanForge: Synthesizing Planners from Natural Language with an LLM-Driven Architect-Builder-Runner Pipeline at a COLM workshop, led by Sarvesh Baskar and Raviteja Bommireddy, 2. Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles at NeurIPS 2026, led by Wang Ma, 3. Selective Escalation from Deterministic to Generative Compliance Validation at IEEE Big Data, led by Kushal Bhandari and Ranjan Sinha, 4. Virtual Data Machine: Agentic Build of an Autonomous Data Stack at the AAAI 2027 Demo Track, and 5.</description>
     </item>
     
     <item>
@@ -283,8 +283,7 @@ From [Grothendieck], I have also learned not to take glory in the difficulty of 
       <guid>https://harshakokel.com/publications/</guid>
       <description>Publications [C24] Seemingly Simple Planning Problems are Computationally Challenging: The Countdown Game,
 Michael Katz, Harsha Kokel, Sarath Sreedharan, In ICLR 2027. paper [W14] PlanForge: Synthesizing Planners from Natural Language with an LLM-Driven Architect-Builder-Runner Pipeline,
-Sarvesh Baskar, Raviteja Bommireddy, Saksham Kumar Sharma, Harsha Kokel, Manas Gaur, Michael Katz, Shirin Sohrabi, Kavitha Srinivas, In Workshop @ COLM 2026. paper [C23] Virtual Data Machine: Agentic Build of an Autonomous Data Stack,
-Haritha Ananthakrishnan, Gregory Bramble, Niharika S.</description>
+Sarvesh Baskar, Raviteja Bommireddy, Saksham Kumar Sharma, Harsha Kokel, Manas Gaur, Michael Katz, Shirin Sohrabi, Kavitha Srinivas, In Workshop @ COLM 2026. paper | code [C23] Virtual Data Machine: Agentic Build of an Autonomous Data Stack,</description>
     </item>
     
     <item>
