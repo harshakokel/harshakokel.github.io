@@ -283,10 +283,9 @@ From [Grothendieck], I have also learned not to take glory in the difficulty of 
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://harshakokel.com/publications/</guid>
-      <description>Publications [W13] Markdown Mayhem : Taming the Agentic Documentation Explosion,
-Harsha Kokel, In Agentic Software Engineering @ CAIS 2026 2026. paper [C20] Make Planning Research Rigorous Again!,
-Michael Katz, Harsha Kokel, Christian Muise, Shirin Sohrabi, Sarath Sreedharan, In ICML 2026. paper [C19] Planning in the LLM Era: Building for Reliability and Efficiency,
-Michael Katz, Harsha Kokel, Kavitha Srinivas, Shirin Sohrabi, In ICAPS 2026. [C17] Automating Thought of Search: A Journey Towards Soundness and Completeness,</description>
+      <description>Publications [C24] Seemingly Simple Planning Problems are Computationally Challenging: The Countdown Game,* accepted
+Michael Katz, Harsha Kokel, Sarath Sreedharan, In ICLR 2027. paper [W14] PlanForge: Synthesizing Planners from Natural Language with an LLM-Driven Architect-Builder-Runner Pipeline,* accepted
+Sarvesh Baskar, Raviteja Bommireddy, Saksham Kumar Sharma, Harsha Kokel, Manas Gaur, Michael Katz, Shirin Sohrabi, Kavitha Srinivas, In Workshop @ COLM 2026. paper [C23] Virtual Data Machine: Agentic Build of an Autonomous Data Stack,* accepted</description>
     </item>
     
     <item>
